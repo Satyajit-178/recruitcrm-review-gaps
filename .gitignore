@@ -1,0 +1,4 @@
+# Review text belongs to the reviewers and Capterra: keep it local
+data/reviews_raw.json
+__pycache__/
+*.pyc

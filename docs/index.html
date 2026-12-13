@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recruit CRM review gaps</title>
+<meta name="description" content="A product gap analysis of 483 public Capterra reviews of Recruit CRM: complaint themes, trends over time and three product priorities.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0F4C4F;--ink:#152022;--soft:#5A6B6C;--track:#E3EEEE;--sun:#FFC93C;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:780px;margin:0 auto;padding:0 max(20px,5vw)}
+header{background:var(--teal);color:#fff;padding:48px 0 56px}
+header .who{margin:0 0 28px;font-size:15px;color:#BFD8D8}
+h1{font-weight:800;font-size:clamp(32px,5.4vw,50px);line-height:1.06;letter-spacing:-.01em;margin:0 0 16px}
+header p.lede{margin:0 0 36px;max-width:62ch;color:#E2EFEF}
+.years{display:grid;gap:14px}
+.yr{display:grid;grid-template-columns:5.5em minmax(0,1fr) 3.2em;align-items:center;gap:14px;font-size:16px}
+.yr .bar{height:34px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+.yr .bar i{display:block;height:100%;background:#fff}
+.yr.now .bar i{background:var(--sun)}
+.yr b{font-size:20px;font-weight:800}
+.yrnote{margin:14px 0 0;font-size:14px;color:#BFD8D8}
+.figs{display:flex;flex-wrap:wrap;gap:20px 44px;padding:36px 0 8px;margin:0}
+.figs div{display:flex;flex-direction:column}
+.figs dt{font-size:14px;color:var(--soft);order:2}
+.figs dd{margin:0;font-size:32px;font-weight:800;line-height:1.1}
+section{padding:40px 0 8px}
+h2{font-weight:800;font-size:clamp(24px,3.4vw,30px);line-height:1.15;margin:0 0 10px}
+section>p{margin:0 0 20px;max-width:66ch}
+.themes{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.themes li{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 2.6em;gap:12px;align-items:center;font-size:15px}
+.themes .bar{height:14px;background:var(--track);border-radius:2px;overflow:hidden}
+.themes .bar i{display:block;height:100%;background:var(--teal)}
+.themes li.up .bar i{background:var(--sun)}
+.themes .n{text-align:right;font-weight:600}
+.themes .rise{display:block;font-size:13px;color:var(--soft)}
+.key{font-size:14px;color:var(--soft);margin:14px 0 0}
+.key i{display:inline-block;width:12px;height:12px;background:var(--sun);vertical-align:-1px;margin-right:6px}
+.prio{border-left:6px solid var(--sun);padding:4px 0 4px 20px;margin:0 0 30px}
+.prio h3{font-size:21px;font-weight:800;margin:0 0 6px;line-height:1.25}
+.prio .rank{display:block;font-size:14px;font-weight:600;color:var(--soft)}
+.prio p{margin:0 0 8px;max-width:64ch}
+.prio dl{margin:0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 14px;font-size:16px}
+.prio dt{font-weight:600}
+.prio dd{margin:0}
+.side{font-size:15px;color:var(--soft);margin-top:-8px}
+.comp{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.comp li{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 2.2em;gap:12px;align-items:center;font-size:15px}
+.comp .bar{height:10px;background:var(--track)}
+.comp .bar i{display:block;height:100%;background:var(--ink)}
+.comp .n{text-align:right}
+ul.plain{margin:0 0 16px;padding-left:20px;max-width:66ch}
+ul.plain li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:15px;margin:6px 0 18px}
+td,th{padding:6px 14px 6px 0;text-align:left;border-bottom:1px solid var(--track)}
+footer{margin-top:40px;padding:28px 0 40px;border-top:1px solid var(--track);font-size:15px;color:var(--soft)}
+@media(max-width:560px){
+ .themes li{grid-template-columns:minmax(0,1fr) 2.6em}
+ .themes .bar{grid-column:1/-1;grid-row:2}
+ .comp li{grid-template-columns:minmax(0,1fr) 2.2em}
+ .comp .bar{grid-column:1/-1;grid-row:2}
+}
+@media (prefers-reduced-motion:no-preference){.yr .bar i{animation:grow .9s ease-out both}@keyframes grow{from{width:0}}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <p class="who">Recruit CRM review gap analysis, by Satyajit Senapati</p>
+  <h1>Recruit CRM is rated 4.9, yet three in four recent reviewers still name something to fix</h1>
+  <p class="lede">I read all 483 public Capterra reviews of Recruit CRM (June 2019 to November 2026), sorted every complaint into product themes, and tracked how they changed over time.</p>
+  <div class="years" id="years" aria-label="Share of reviews with a real complaint, by period"></div>
+  <p class="yrnote">Share of reviews whose "What do you dislike?" answer names a real problem, not "nothing".</p>
+ </div>
+</header>
+
+<main class="wrap">
+ <dl class="figs" id="figs"></dl>
+
+ <section id="themes">
+  <h2>Complaints are spread out, and six themes are growing</h2>
+  <p>Out of <span data-k="complaints"></span> reviews with a real complaint, here is how often each theme comes up. One review can name more than one theme.</p>
+  <ul class="themes" id="themeList"></ul>
+  <p class="key"><i></i>Growing: share of complaints up by 3 points or more from 2019–21 to 2024–26.</p>
+ </section>
+
+ <section id="priorities">
+  <h2>What I would build next</h2>
+  <p>I ranked themes by how often they appear, whether they are growing, and how many of those reviewers held back the fifth star.</p>
+
+  <div class="prio">
+   <h3><span class="rank">Priority 1</span>Reports people can shape themselves</h3>
+   <p>Reporting complaints doubled as a share of all complaints (6% to 12%), and 23% of those reviewers gave fewer than 5 stars, more than twice the 10% across all reviews. People ask to edit reports, pick which fields come back, report on a job or client's progress, see live data without history, and get a business development dashboard. Some teams track this in Power BI or Asana instead.</p>
+   <dl>
+    <dt>Build</dt><dd>A report builder with saved templates for owners, recruiters and client updates.</dd>
+    <dt>Measure</dt><dd>Share of accounts that save a custom report within 30 days; reporting mentions in new reviews.</dd>
+   </dl>
+  </div>
+
+  <div class="prio">
+   <h3><span class="rank">Priority 2</span>Search that finds the right candidate first time</h3>
+   <p>Search complaints grew from 8% to 12% of complaints. The asks are specific: radius search that works because addresses are geocoded, filtering by title and location together, hiding people already screened for this search, more accurate boolean results, and matching the database against a job description.</p>
+   <dl>
+    <dt>Build</dt><dd>Location-aware search, a "hide already reviewed" toggle and "find matches for this job".</dd>
+    <dt>Measure</dt><dd>Searches that end in a shortlist; time from job opened to first submission.</dd>
+   </dl>
+  </div>
+
+  <div class="prio">
+   <h3><span class="rank">Priority 3</span>Customisation without needing the next plan</h3>
+   <p>Customisation complaints doubled (8% to 17%) and pricing complaints rose to 13% in 2024–26, while value for money is now the lowest sub-rating (4.69). Many of these complaints are about limits tied to plans: custom fields on the Team plan, permissions and the API only on higher tiers, and credit packs larger than small teams need.</p>
+   <dl>
+    <dt>Build</dt><dd>Test small paid add-ons (extra custom fields, API access) and smaller credit packs before a full upgrade.</dd>
+    <dt>Measure</dt><dd>Add-on take-up, upgrade rate and the value-for-money rating.</dd>
+   </dl>
+  </div>
+  <p class="side">Speed and reliability stays at 13–15% of complaints in every period. It is a quality goal to track every release, not a new feature.</p>
+ </section>
+
+ <section id="switch">
+  <h2>Most reviewers came from Bullhorn</h2>
+  <p>Of the 134 reviewers who named the product they switched from, 41 came from Bullhorn, more than the next nine products put together. Former Bullhorn users are the group to design onboarding for.</p>
+  <ul class="comp" id="compList"></ul>
+ </section>
+
+ <section id="method">
+  <h2>How I did it</h2>
+  <ul class="plain">
+   <li><b>Data:</b> all 483 reviews on Recruit CRM's public Capterra page, read on 13 Dec 2026, including ratings, the like and dislike answers, tenure and products switched from. Reviewer names were not collected, and review text is not published here.</li>
+   <li><b>Real complaints:</b> a keyword rule removed "nothing to dislike" answers. I then read every answer and corrected the rule by hand, which left <span data-k="complaints"></span> real complaints.</li>
+   <li><b>Themes:</b> I wrote 19 keyword rules after reading every complaint, then checked each match in context. <span data-k="untagged"></span> complaints fit no theme.</li>
+   <li><b>Sentiment model:</b> TF-IDF and logistic regression, trained on reviewers' own like (positive) and dislike (negative) answers, split by review so no reviewer is in both sets.</li>
+  </ul>
+  <div class="scroll"><table id="modelTable"></table></div>
+  <p><b>What the model taught me:</b> it learned "easy to use" and "support" as positive and "slow", "missing" and "wish" as negative. But it labels most "nothing to dislike" answers as negative, because they sit under the dislike question. It agreed with the hand labels on only <span data-k="agree"></span> of answers, so the hand labels decide what counts as a complaint.</p>
+  <p><b>Limits:</b> 90% of reviews are 5 stars, 70% of reviewers had used the product for under a year, and 2024–26 has 137 reviews, so small shifts in share are rough. Capterra shows reviews that reviewers chose to write, not a random sample of customers.</p>
+ </section>
+
+ <footer>Source: <a href="https://www.capterra.com/p/174348/Recruit-CRM/reviews/">Recruit CRM reviews on Capterra</a>. Code and method: <a href="https://github.com/Satyajit-178/recruitcrm-review-gaps">github.com/Satyajit-178/recruitcrm-review-gaps</a>. An independent student project, not affiliated with Recruit CRM.</footer>
+</main>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = x => Math.round(x * 100) + '%';
+fetch('summary.json').then(r => r.json()).then(s => {
+  const P = ['2019-2021', '2022-2023', '2024-2026'];
+  document.getElementById('years').innerHTML = P.map((p, i) => {
+    const v = s.periods[p].complaint_share;
+    return `<div class="yr${i === 2 ? ' now' : ''}"><span>${esc(p.replace('-20', '–'))}</span><span class="bar"><i style="width:${v * 100}%"></i></span><b>${pct(v)}</b></div>`;
+  }).join('');
+  const figs = [
+    [s.reviews, 'public reviews read'],
+    [s.avg_overall.toFixed(2), 'average stars out of 5'],
+    [s.complaints, 'name a real complaint'],
+    [`${s.periods['2019-2021'].recommend} → ${s.periods['2024-2026'].recommend}`, 'likelihood to recommend, out of 10']
+  ];
+  document.getElementById('figs').innerHTML = figs.map(([v, l]) => `<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('');
+  const max = Math.max(...s.themes.map(t => t.share_of_complaints));
+  document.getElementById('themeList').innerHTML = s.themes.map(t => {
+    const a = t.by_period['2019-2021'], b = t.by_period['2024-2026'], up = b - a >= 0.03;
+    return `<li class="${up ? 'up' : ''}"><span>${esc(t.theme)}${up ? `<span class="rise">${pct(a)} → ${pct(b)} of complaints</span>` : ''}</span><span class="bar" aria-hidden="true"><i style="width:${t.share_of_complaints / max * 100}%"></i></span><span class="n">${t.mentions}</span></li>`;
+  }).join('');
+  const cmax = s.switched_from[0][1];
+  document.getElementById('compList').innerHTML = s.switched_from.slice(0, 6).map(([n, c]) =>
+    `<li><span>${esc(n)}</span><span class="bar" aria-hidden="true"><i style="width:${c / cmax * 100}%"></i></span><span class="n">${c}</span></li>`).join('');
+  const m = s.model;
+  document.getElementById('modelTable').innerHTML = `<tr><th>Held-out answers</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1</th></tr><tr><td>${m.test_texts}</td><td>${pct(m.accuracy)}</td><td>${m.precision}</td><td>${m.recall}</td><td>${m.f1}</td></tr>`;
+  const fill = {complaints: s.complaints, untagged: s.untagged_complaints, agree: pct(m.complaint_detection_agreement)};
+  document.querySelectorAll('[data-k]').forEach(e => e.textContent = fill[e.dataset.k]);
+}).catch(() => {
+  document.getElementById('figs').textContent = 'The data file summary.json did not load. Open this page from its GitHub Pages address or a local web server.';
+});
+}
+</script>
+</body>
+</html>
